@@ -65,3 +65,7 @@ make
 # Запуск тестов
 bash tests/run_tests.sh
 ```
+
+## Блок-схема
+
+<img width="281" height="880" alt="image" src="https://github.com/user-attachments/assets/695ac070-8839-4966-8e9a-de97652de898" />
